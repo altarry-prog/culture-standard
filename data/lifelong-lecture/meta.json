@@ -19,7 +19,6 @@
     "EDC_START_TIME",
     "EDC_TRGET_TYPE",
     "HOMEPAGE_URL",
-    "INSTRCTR_NM",
     "INSTT_CODE",
     "INSTT_NM",
     "LCTRE_CO",
@@ -38,9 +37,10 @@
     "SLCTN_MTH_TYPE"
   ],
   "버린칸": [
+    "INSTRCTR_NM",
     "OPER_PHONE_NUMBER"
   ],
-  "시군구수": 0,
+  "시군구수": 264,
   "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
   "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
 }
