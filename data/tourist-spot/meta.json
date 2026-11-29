@@ -1,0 +1,41 @@
+{
+  "자료": "전국관광지정보표준데이터",
+  "pk": "15021141",
+  "원천": "https://www.data.go.kr/data/15021141/standard.do",
+  "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15021141",
+  "받은 방법": "포털 화면 다운로드(키 없음)",
+  "수집일": "2026-11-29",
+  "상태": "성공",
+  "건수": 897,
+  "원천전체건수": 897,
+  "비고": "",
+  "남긴칸": [
+    "ACEPTNC_CO",
+    "APPN_DATE",
+    "AR",
+    "CNVNNC_FCLTY",
+    "HOSPITALITY_FCLTY",
+    "INSTITUTION_NM",
+    "INSTT_CODE",
+    "INSTT_NM",
+    "LNMADR",
+    "MVM_AMSMT_FCLTY",
+    "PRKPLCE_CO",
+    "RDNMADR",
+    "RECRT_CLTUR_FCLTY",
+    "REFERENCE_DATE",
+    "SPORT_FCLTY",
+    "STAYNG_INFO",
+    "TRRSRT_INTRCN",
+    "TRRSRT_NM",
+    "TRRSRT_SE"
+  ],
+  "버린칸": [
+    "LATITUDE",
+    "LONGITUDE",
+    "PHONE_NUMBER"
+  ],
+  "시군구수": 166,
+  "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
+  "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
+}

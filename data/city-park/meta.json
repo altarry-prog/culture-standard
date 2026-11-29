@@ -1,0 +1,38 @@
+{
+  "자료": "전국도시공원정보표준데이터",
+  "pk": "15012890",
+  "원천": "https://www.data.go.kr/data/15012890/standard.do",
+  "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15012890",
+  "받은 방법": "포털 화면 다운로드(키 없음)",
+  "수집일": "2026-11-29",
+  "상태": "성공",
+  "건수": 18376,
+  "원천전체건수": 18376,
+  "비고": "",
+  "남긴칸": [
+    "AMSMT_FCLTY",
+    "APPN_NTFC_DATE",
+    "CLTR_FCLTY",
+    "CNVNNC_FCLTY",
+    "ETC_FCLTY",
+    "INSTITUTION_NM",
+    "INSTT_CODE",
+    "INSTT_NM",
+    "LNMADR",
+    "MANAGE_NO",
+    "MVM_FCLTY",
+    "PARK_AR",
+    "PARK_NM",
+    "PARK_SE",
+    "RDNMADR",
+    "REFERENCE_DATE"
+  ],
+  "버린칸": [
+    "LATITUDE",
+    "LONGITUDE",
+    "PHONE_NUMBER"
+  ],
+  "시군구수": 288,
+  "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
+  "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
+}

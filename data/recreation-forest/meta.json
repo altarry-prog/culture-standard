@@ -1,0 +1,36 @@
+{
+  "자료": "전국휴양림표준데이터",
+  "pk": "15013111",
+  "원천": "https://www.data.go.kr/data/15013111/standard.do",
+  "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15013111",
+  "받은 방법": "포털 화면 다운로드(키 없음)",
+  "수집일": "2026-11-29",
+  "상태": "성공",
+  "건수": 186,
+  "원천전체건수": 186,
+  "비고": "",
+  "남긴칸": [
+    "ACEPTNC_CO",
+    "ADMFEE",
+    "CTPRVN_NM",
+    "HOMEPAGE_URL",
+    "INSTITUTION_NM",
+    "INSTT_CODE",
+    "INSTT_NM",
+    "MAIN_FCLTY_NM",
+    "RCRFRST_AR",
+    "RCRFRST_NM",
+    "RCRFRST_TYPE",
+    "RDNMADR",
+    "REFERENCE_DATE",
+    "STAYNG_POSBL_YN"
+  ],
+  "버린칸": [
+    "LATITUDE",
+    "LONGITUDE",
+    "TELEPHONE_NUMBER"
+  ],
+  "시군구수": 116,
+  "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
+  "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
+}

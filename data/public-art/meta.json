@@ -1,0 +1,31 @@
+{
+  "자료": "전국공공미술및조형물정보표준데이터",
+  "pk": "15129443",
+  "원천": "https://www.data.go.kr/data/15129443/standard.do",
+  "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15129443",
+  "받은 방법": "포털 화면 다운로드(키 없음)",
+  "수집일": "2026-11-29",
+  "상태": "성공",
+  "건수": 4941,
+  "원천전체건수": 4941,
+  "비고": "",
+  "남긴칸": [
+    "CTPV_NM",
+    "DATA_CRTR_YMD",
+    "INSTT_CODE",
+    "INSTT_NM",
+    "LCTN_LOTNO_ADDR",
+    "LCTN_ROAD_NM",
+    "MNG_INST_NM",
+    "SGG_NM",
+    "SPCFCT",
+    "WRKS_NM",
+    "WRKS_TYPE"
+  ],
+  "버린칸": [
+    "MNG_INST_TELNO"
+  ],
+  "시군구수": 87,
+  "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
+  "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
+}
