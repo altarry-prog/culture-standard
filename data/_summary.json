@@ -182,6 +182,27 @@
       "건수": null,
       "시군구수": null,
       "비고": "파일 받기 칸 목록 실패: HTTP Error 500: Internal Server Error"
+    },
+    "school-basic": {
+      "자료": "전국초중등학교기본정보표준데이터",
+      "상태": "실패",
+      "건수": null,
+      "시군구수": null,
+      "비고": ""
+    },
+    "academy": {
+      "자료": "전국학원및교습소표준데이터",
+      "상태": "실패",
+      "건수": null,
+      "시군구수": null,
+      "비고": "파일 받기 칸 목록 실패: HTTP Error 500: Internal Server Error"
+    },
+    "playground": {
+      "자료": "전국어린이놀이시설표준데이터",
+      "상태": "실패",
+      "건수": null,
+      "시군구수": null,
+      "비고": ""
     }
   }
 }
