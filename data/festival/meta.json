@@ -4,7 +4,7 @@
   "원천": "https://www.data.go.kr/data/15013104/standard.do",
   "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15013104",
   "받은 방법": "포털 화면 다운로드(키 없음)",
-  "수집일": "2026-12-02",
+  "수집일": "2026-12-03",
   "상태": "성공",
   "건수": 1390,
   "원천전체건수": 1390,
