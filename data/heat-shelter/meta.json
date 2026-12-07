@@ -1,0 +1,41 @@
+{
+  "자료": "전국무더위쉼터표준데이터",
+  "pk": "15013199",
+  "원천": "https://www.data.go.kr/data/15013199/standard.do",
+  "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15013199",
+  "받은 방법": "포털 화면 다운로드(키 없음)",
+  "수집일": "2026-12-07",
+  "상태": "성공",
+  "건수": 42226,
+  "원천전체건수": 42226,
+  "비고": "",
+  "남긴칸": [
+    "ACEPTNC_POSBL_CO",
+    "ARCNDTN_HOLD_CO",
+    "FAN_HOLD_CO",
+    "FCLTY_AR",
+    "INSTITUTION_NM",
+    "INSTT_CODE",
+    "INSTT_NM",
+    "LEGALDONG_NM",
+    "LNMADR",
+    "NIGHT_EXTN_YN",
+    "OPER_CLOSE_DATE",
+    "OPER_OPEN_DATE",
+    "PARTCLR",
+    "RDNMADR",
+    "REFERENCE_DATE",
+    "SHLTR_NM",
+    "SHLTR_TYPE",
+    "STAYNG_YN",
+    "WKEND_USE_YN"
+  ],
+  "버린칸": [
+    "LATITUDE",
+    "LONGITUDE",
+    "PHONE_NUMBER"
+  ],
+  "시군구수": 205,
+  "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
+  "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
+}
