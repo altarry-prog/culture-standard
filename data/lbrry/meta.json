@@ -4,7 +4,7 @@
   "원천": "https://www.data.go.kr/data/15013109/standard.do",
   "호출": "https://www.data.go.kr/download/standard.json?publicDataPk=15013109",
   "받은 방법": "포털 화면 다운로드(키 없음)",
-  "수집일": "2026-12-14",
+  "수집일": "2026-12-15",
   "상태": "성공",
   "건수": 3627,
   "원천전체건수": 3627,
@@ -19,8 +19,10 @@
     "HOMEPAGE_URL",
     "INSTT_CODE",
     "INSTT_NM",
+    "LATITUDE",
     "LBRRY_NM",
     "LBRRY_SE",
+    "LONGITUDE",
     "LON_CO",
     "LON_DAYCNT",
     "NONE_BOOK_CO",
@@ -37,10 +39,9 @@
     "WEEKDAY_OPER_OPEN_HHMM"
   ],
   "버린칸": [
-    "LATITUDE",
-    "LONGITUDE",
     "PHONE_NUMBER"
   ],
+  "좌표 남긴 줄": 2138,
   "시군구수": 260,
   "저장방식": "최신 정리본(latest.csv.gz) + 시군구 개수. 원본 월별 묶음은 Release 첨부",
   "이용조건": "공공데이터포털 표준데이터(공공누리 제1유형·이용허락범위 제한 없음이 원칙, 기관별 확인). 출처: 공공데이터포털"
